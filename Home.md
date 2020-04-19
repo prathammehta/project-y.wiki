@@ -1,5 +1,3 @@
-#project-y
-
-* Weekly progress tracker
+# project-y
 
 
