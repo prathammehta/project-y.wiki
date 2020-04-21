@@ -6,4 +6,4 @@
 # Sonali
 
 * Finish relativity lectures
-* Play with OpenRelativity
+* Poke around OpenRelativity
